@@ -1,0 +1,22 @@
+# Visual Studio build output
+Debug/
+Release/
+x64/
+x86/
+*.user
+*.suo
+*.ncb
+*.sdf
+*.opensdf
+.vs/
+ipch/
+
+# Object and binary files
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.idb
+*.tlog
